@@ -197,13 +197,6 @@ The Vite dev server proxies `/api` requests to `http://localhost:8080`.
 
 - Swagger UI: `http://localhost:8080/swagger-ui/index.html`
 
-Default PostgreSQL connection:
-
-```text
-URL: jdbc:postgresql://localhost:5432/zorvyn
-Username: somu
-Password: somu
-```
 
 ### 4. Default admin
 
